@@ -1,0 +1,165 @@
+.testbanner{
+  color: rgb(9, 145, 100);
+}
+
+.solgan{
+  color: blue;
+}
+
+.code{
+  color: aqua;
+}
+
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f3f3f3;
+
+}
+
+.register-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-form input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.register-form button {
+  width: 100%;
+  padding: 10px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.register-form button:hover {
+  background: #357ab8;
+}
+
+/* Cartcount */
+.cartsty {
+  text-align: center;       
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.cartsty h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.btn1,
+.btn2 {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Add to Cart button */
+.btn1 {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn1:hover {
+  background-color: #0e7a13;
+}
+
+/* Remove from Cart button */
+.btn2 {
+  background-color: #e53935;
+  color: white;
+}
+
+.btn2:hover {
+  background-color: #970202;
+}
+
+
+/* pagination */
+h2 {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: left;
+  margin-left: 300px;
+  margin-bottom: 20px;
+}
+
+/* Pagination Container */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+ 
+}
+
+/* Pagination Buttons */
+.pagination button {
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s ease;
+  
+}
+
+/* Hover Effect */
+.pagination button:hover:not(:disabled) {
+  background: #e9f3ff;
+  border-color: #8bbcff;
+}
+
+/* Active Page */
+.pagination button.active {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+  font-weight: bold;
+}
+
+/* Disabled Buttons */
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Post List */
+ul {
+  width: 80%;
+  margin: auto;
+  padding: 0;
+  list-style-position: inside;
+}
+
+li {
+  margin: 6px 0;
+  font-size: 18px;
+  /* text-align: center; */
+}
